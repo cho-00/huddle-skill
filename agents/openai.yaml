@@ -1,0 +1,3 @@
+# For Codex: run only when the user calls $huddle
+policy:
+  allow_implicit_invocation: false
